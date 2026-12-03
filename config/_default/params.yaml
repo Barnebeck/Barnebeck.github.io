@@ -19,16 +19,16 @@ hugoblox:
     mode: system
     pack: "default"
     colors:
-      primary: "#097689"   # teal (after the academicpages "dirt" theme)
-      secondary: "#097689"
-      neutral: "stone"
+      primary: "#0b6e99"   # restrained academic blue (close to the previous site's #006699)
+      secondary: "#0b6e99"
+      neutral: "slate"
     colors_light: {}
     colors_dark:
-      primary: "#79dcec"
-      secondary: "#79dcec"
+      primary: "#5fb4dc"
+      secondary: "#5fb4dc"
 
-  # Typography: the "modern" pack's sizes/spacing, with Lato for headings and body.
-  # Lato is self-hosted (static/fonts/lato/) and wired up in
+  # Typography: the "modern" pack's sizes/spacing, with Inter for headings and body.
+  # Inter is self-hosted (static/fonts/inter/) and wired up in
   # assets/css/hbx/blocks/shared/tba/fonts.css; "system-sans" here stops the theme loading its own (remote) font.
   typography:
     pack: "modern"
