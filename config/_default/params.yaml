@@ -19,8 +19,8 @@ hugoblox:
     mode: system
     pack: "default"
     colors:
-      primary: "#E77500"   # Academic-style orange accent
-      secondary: "#E77500"
+      primary: "#B5541C"   # burnt orange accent
+      secondary: "#B5541C"
       neutral: "slate"
     colors_light: {}
     colors_dark:
