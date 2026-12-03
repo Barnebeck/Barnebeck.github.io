@@ -5,22 +5,44 @@
    ========================================================================== */
 
 :root {
-  --tba-text: rgb(30 41 59);          /* slate-800 */
-  --tba-muted: rgb(71 85 105);        /* slate-600 */
-  --tba-faint: rgb(100 116 139);      /* slate-500 */
-  --tba-rule: rgb(226 232 240);       /* slate-200 */
-  --tba-tint: rgb(248 250 252);       /* slate-50 */
-  --tba-link: var(--color-primary-700);
+  /* Light palette after academicpages' "dirt" theme: warm off-white page,
+     charcoal text, warm grey secondary text, beige rules, teal links. */
+  --tba-text: #343434;
+  --tba-muted: #625f57;               /* warm grey (darkened from #8e8b82 for legibility) */
+  --tba-faint: #8e8b82;
+  --tba-rule: #e9dcbe;                /* beige */
+  --tba-tint: #fafafa;
+  --tba-link: #097689;                /* teal (a shade darker than #0d8fa8 for contrast on #f3f3f3) */
   --tba-measure: 46rem;               /* reading width */
 }
-.dark {
-  --tba-text: rgb(226 232 240);
-  --tba-muted: rgb(176 190 208);
-  --tba-faint: rgb(148 163 184);
-  --tba-rule: rgb(51 65 85);
-  --tba-tint: rgb(15 23 42 / 0.6);
-  --tba-link: var(--color-primary-300);
+html:not(.dark) {
+  --hb-color-background: #f3f3f3;
+  --hb-color-foreground: #343434;
+  --hb-color-header-bg: #f3f3f3;
+  --hb-color-header-fg: #343434;
+  --hb-color-footer-bg: #f3f3f3;
+  --hb-color-footer-fg: #625f57;
 }
+.dark {
+  /* Dark palette after the "dirt" theme's dark variant */
+  --hb-color-background: #231e18;
+  --hb-color-foreground: #e4d4c8;
+  --hb-color-header-bg: #231e18;
+  --hb-color-header-fg: #e4d4c8;
+  --hb-color-footer-bg: #231e18;
+  --hb-color-footer-fg: #cabcb1;
+  --tba-text: #e4d4c8;
+  --tba-muted: #cabcb1;
+  --tba-faint: #a89a8e;
+  --tba-rule: #48413a;
+  --tba-tint: #302b25;
+  --tba-link: #79dcec;
+}
+
+/* Header: flat, separated from the page by a thin beige rule */
+#site-header.header { box-shadow: none; border-bottom: 1px solid var(--tba-rule); }
+#site-header a:hover { color: var(--tba-link); }
+footer { color: var(--tba-muted) !important; }
 
 /* Sections on landing pages: even rhythm, thin dividers, no backgrounds */
 .hbb-section:has(> .tba-wrap) { padding: 0; }
