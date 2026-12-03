@@ -153,3 +153,68 @@
 .tba-cm .tba-group { margin-top: 2.25rem; }
 .tba-cm .tba-group .tba-h2 { margin-bottom: 0.4rem; }
 @media (max-width: 760px) { .tba-cm-row { padding: 0.8rem 0.5rem; margin: 0 -0.5rem; } }
+
+/* ==========================================================================
+   Classic Hugo Academic look: white page, Montserrat headings, Roboto body,
+   orange accent (#E77500), underlined section titles, centred profile card.
+   ========================================================================== */
+:root {
+  --tba-accent: #E77500;
+  --tba-text: rgb(0 0 0 / 0.8);
+  --tba-heading: #313131;
+  --tba-muted: rgb(0 0 0 / 0.6);
+  --tba-faint: rgb(0 0 0 / 0.5);
+  --tba-rule: #d9dfe4;
+  --tba-link: var(--tba-accent);
+}
+html:not(.dark) {
+  --hb-color-background: #ffffff;
+  --hb-color-foreground: rgb(0 0 0 / 0.8);
+  --hb-color-header-bg: #ffffff;
+  --hb-color-header-fg: var(--tba-accent);
+}
+.dark {
+  --tba-accent: #f5a04a;
+  --tba-heading: rgb(226 232 240);
+  --tba-muted: rgb(176 190 208);
+  --tba-faint: rgb(148 163 184);
+  --tba-link: var(--tba-accent);
+}
+html { font-size: 17px; }
+
+/* Header: white bar with a soft shadow, orange brand and menu */
+#site-header.header { box-shadow: 0 0.125rem 0.25rem 0 rgb(0 0 0 / 0.11); }
+#site-header .navbar-brand, #site-header .nav-item a { color: var(--tba-accent); }
+#site-header .navbar-brand { font-family: var(--tba-font-heading); font-weight: 600; }
+#site-header .nav-item a:hover { color: var(--tba-heading); }
+
+/* Headings in Montserrat; section titles bold with a thin rule underneath */
+.tba-h1, .tba-h2, .tba-name, .tba-prose h3 { font-family: var(--tba-font-heading); color: var(--tba-heading); letter-spacing: 0; }
+.tba-h2 { font-size: 1.45rem; font-weight: 700; padding-bottom: 0.65rem; border-bottom: 1px solid var(--tba-rule); }
+.tba-head-row { border-bottom: 1px solid var(--tba-rule); padding-bottom: 0.65rem; margin-bottom: 0.75rem; }
+.tba-head-row .tba-h2 { border-bottom: 0; padding-bottom: 0; }
+.hbb-section + .hbb-section .tba-wrap { border-top: 0; }
+.tba-wrap { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+
+/* Links: orange, no underline until hover (Academic style) */
+.tba-prose a, .tba-pub-venue a, .tba-affil a, .tba-more, .tba-kicker a { text-decoration-color: transparent; }
+.tba-prose a:hover, .tba-more:hover, .tba-kicker a:hover, .tba-affil a:hover { text-decoration-color: currentColor; }
+
+/* Profile card: centred, light-weight name, icon-only links */
+.tba-profile-card { text-align: center; }
+.tba-avatar { margin-left: auto; margin-right: auto; }
+.tba-name { font-size: 1.75rem; font-weight: 300; margin-top: 0.25rem; }
+.tba-role, .tba-affil { font-weight: 300; color: var(--tba-muted); }
+.tba-links { grid-auto-flow: column; justify-content: center; gap: 1.1rem; }
+.tba-links a { color: var(--tba-accent); }
+.tba-links a:hover { color: var(--tba-heading); }
+.tba-links span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.tba-icon { width: 1.5rem; height: 1.5rem; }
+
+/* Publications: bold titles, underlined when linked */
+.tba-pub { border-bottom: 0; padding: 0.8rem 0; }
+.tba-pub-title { font-weight: 700; }
+.tba-pub-title a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+.tba-pub-title a:hover { color: var(--tba-accent); }
+.tba-pub-links .hb-attachment-link { color: var(--tba-accent); }
+.tba-pub-links .hb-attachment-link:hover { border-color: var(--tba-accent); }
