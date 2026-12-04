@@ -11,4 +11,4 @@ cascade:
     reading_time: false
     share: false
 ---
-Journal articles, book chapters, book reviews and policy publications, newest first. **Article** opens the publication; **Cite** copies a BibTeX record. Citation counts are on [Google Scholar](https://scholar.google.com/citations?hl=en&user=XP_ZiYYAAAAJ&view_op=list_works).
+Journal articles, book chapters, book reviews and policy publications, newest first. **Article** opens the publication; **BibTeX** copies the citation to your clipboard. Citation counts are on [Google Scholar](https://scholar.google.com/citations?hl=en&user=XP_ZiYYAAAAJ&view_op=list_works).

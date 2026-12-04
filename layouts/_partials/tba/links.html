@@ -1,5 +1,5 @@
 {{/* Publication buttons: ONE "Article" button (https://doi.org/<DOI> when a DOI exists, otherwise the
-     first source/site/pdf link), a "PDF" button only when it is a different file, and "Cite" (cite.bib).
+     first source/site/pdf link), a "PDF" button only when it is a different file, and "BibTeX" (cite.bib).
      Args: .page, .size ("small" for lists, "large" for the paper page). */}}
 {{ $p := .page }}
 {{ $cls := printf "hb-attachment-link hb-attachment-link-%s" (.size | default "small") }}
@@ -17,4 +17,4 @@
 {{ if eq $pdf $article }}{{ $pdf = "" }}{{ end }}
 {{ with $article }}<a class="{{ $cls }} tba-btn-article" href="{{ . }}" target="_blank" rel="noopener">Article</a>{{ end }}
 {{ with $pdf }}<a class="{{ $cls }} tba-btn-pdf" href="{{ . }}" target="_blank" rel="noopener">PDF</a>{{ end }}
-{{ with $p.Resources.GetMatch "cite.bib" }}<button class="{{ $cls }} js-cite-clipboard cursor-pointer" type="button" data-filename="{{ .RelPermalink }}">Cite</button>{{ end }}
+{{ with $p.Resources.GetMatch "cite.bib" }}<button class="{{ $cls }} js-cite-clipboard cursor-pointer" type="button" data-filename="{{ .RelPermalink }}">BibTeX</button>{{ end }}
