@@ -155,42 +155,53 @@
 @media (max-width: 760px) { .tba-cm-row { padding: 0.8rem 0.5rem; margin: 0 -0.5rem; } }
 
 /* ==========================================================================
-   Classic Hugo Academic look: white page, Montserrat headings, Roboto body,
-   burnt-orange accent (#B5541C), underlined section titles, centred profile card.
+   Classic Hugo Academic look: Montserrat headings, Roboto body,
+   "Ivory & Oxblood" palette: warm ivory page, near-black ink, oxblood links.
+   The name and menu stay in ink; the accent is used only for text links.
    ========================================================================== */
 :root {
-  --tba-accent: #B5541C;
-  --tba-text: rgb(0 0 0 / 0.8);
-  --tba-heading: #313131;
-  --tba-muted: rgb(0 0 0 / 0.6);
-  --tba-faint: rgb(0 0 0 / 0.5);
-  --tba-rule: #d9dfe4;
+  --tba-accent: #7B2D26;
+  --tba-text: #2B2B2B;
+  --tba-heading: #1C1C1C;
+  --tba-muted: #6B665E;
+  --tba-faint: #8A847A;
+  --tba-rule: #E4DED3;
+  --tba-tint: #F4F0E8;
   --tba-link: var(--tba-accent);
 }
 html:not(.dark) {
-  --hb-color-background: #ffffff;
-  --hb-color-foreground: rgb(0 0 0 / 0.8);
-  --hb-color-header-bg: #ffffff;
-  --hb-color-header-fg: var(--tba-accent);
+  --hb-color-background: #FBF9F5;
+  --hb-color-foreground: #2B2B2B;
+  --hb-color-header-bg: #FBF9F5;
+  --hb-color-header-fg: #1C1C1C;
+  --hb-color-footer-bg: #FBF9F5;
+  --hb-color-footer-fg: #6B665E;
 }
 .dark {
   /* Must restate every colour: the :root block above comes later than the original .dark block */
-  --tba-accent: #e08a52;
-  --tba-text: rgb(226 232 240);
-  --tba-rule: rgb(51 65 85);
-  --tba-tint: rgb(15 23 42 / 0.6);
-  --tba-heading: rgb(226 232 240);
-  --tba-muted: rgb(176 190 208);
-  --tba-faint: rgb(148 163 184);
+  --hb-color-background: #1C1A18;
+  --hb-color-foreground: #E8E3DA;
+  --hb-color-header-bg: #1C1A18;
+  --hb-color-header-fg: #F2EEE7;
+  --hb-color-footer-bg: #1C1A18;
+  --hb-color-footer-fg: #A9A296;
+  --tba-accent: #D98C80;
+  --tba-text: #E8E3DA;
+  --tba-heading: #F2EEE7;
+  --tba-muted: #A9A296;
+  --tba-faint: #8C867B;
+  --tba-rule: #3A3530;
+  --tba-tint: #24211E;
   --tba-link: var(--tba-accent);
 }
 html { font-size: 17px; }
 
-/* Header: white bar with a soft shadow, orange brand and menu */
-#site-header.header { box-shadow: 0 0.125rem 0.25rem 0 rgb(0 0 0 / 0.11); }
-#site-header .navbar-brand, #site-header .nav-item a { color: var(--tba-accent); }
+/* Header: flat, ink-coloured name and menu, thin rule underneath */
+#site-header.header { box-shadow: none; border-bottom: 1px solid var(--tba-rule); }
+#site-header .navbar-brand, #site-header .nav-item a { color: var(--tba-heading); }
 #site-header .navbar-brand { font-family: var(--tba-font-heading); font-weight: 600; }
-#site-header .nav-item a:hover { color: var(--tba-heading); }
+#site-header .nav-item a { font-weight: 500; }
+#site-header .nav-item a:hover { color: var(--tba-accent); }
 
 /* Headings in Montserrat; section titles bold with a thin rule underneath */
 .tba-h1, .tba-h2, .tba-name, .tba-prose h3 { font-family: var(--tba-font-heading); color: var(--tba-heading); letter-spacing: 0; }
@@ -210,8 +221,9 @@ html { font-size: 17px; }
 .tba-name { font-size: 1.75rem; font-weight: 300; margin-top: 0.25rem; }
 .tba-role, .tba-affil { font-weight: 300; color: var(--tba-muted); }
 .tba-links { grid-auto-flow: column; justify-content: center; gap: 1.1rem; }
-.tba-links a { color: var(--tba-accent); }
-.tba-links a:hover { color: var(--tba-heading); }
+.tba-links a { color: var(--tba-muted); }
+.tba-links a:hover { color: var(--tba-accent); }
+.tba-affil a { color: var(--tba-muted); }
 .tba-links span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .tba-icon { width: 1.5rem; height: 1.5rem; }
 
@@ -220,5 +232,5 @@ html { font-size: 17px; }
 .tba-pub-title { font-weight: 700; }
 .tba-pub-title a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
 .tba-pub-title a:hover { color: var(--tba-accent); }
-.tba-pub-links .hb-attachment-link { color: var(--tba-accent); }
-.tba-pub-links .hb-attachment-link:hover { border-color: var(--tba-accent); }
+.tba-pub-links .hb-attachment-link { color: var(--tba-muted); border-color: var(--tba-rule); }
+.tba-pub-links .hb-attachment-link:hover { color: var(--tba-accent); border-color: var(--tba-accent); }

@@ -19,13 +19,13 @@ hugoblox:
     mode: system
     pack: "default"
     colors:
-      primary: "#B5541C"   # burnt orange accent
-      secondary: "#B5541C"
-      neutral: "slate"
+      primary: "#7B2D26"   # oxblood accent
+      secondary: "#7B2D26"
+      neutral: "stone"
     colors_light: {}
     colors_dark:
-      primary: "#5fb4dc"
-      secondary: "#5fb4dc"
+      primary: "#D98C80"
+      secondary: "#D98C80"
 
   # Typography: the "modern" pack's sizes/spacing, with Montserrat (headings) and Roboto (body).
   # Both are self-hosted (static/fonts/) and wired up in
