@@ -1,0 +1,4 @@
+{{/* Front page only: hide the site name in the header, since the profile card
+     right below already shows it. visibility (not display) keeps the menu in
+     the same position as on other pages. */}}
+{{ if .IsHome }}<style>#site-header .navbar-brand { visibility: hidden; }</style>{{ end }}
